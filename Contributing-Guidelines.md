@@ -1,3 +1,5 @@
+We started our GitHub project from a clone of a previous project to help set up the initial
+
 In trimester 2, it is required that you have a policy on Contributing Guidelines.  Many student have reflected about problems of merging and managing change.  You need to create a policy to communicate how Scrum Team or Others should contribute to your project.  Here are some resources I expect you to understand...
 Pull Requests and Branches.  
 An alternative to branches is Forks.

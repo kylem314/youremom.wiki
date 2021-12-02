@@ -23,7 +23,7 @@ Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS
 </details>
 
 <details>
-  <summary>Click for Raspberry Pi 4 OS and Software!</summary>
+  <summary>Click for Raspberry Pi 4 OS and Software</summary>
 
 RPi OS deployment preparation: RPi with NOOBS installed on SSD is very simple.  At boot select Raspberry Pi OS and you are on your way.  Since this will be private IP host on your home network, ultimately Port Forwarding is required to make your machine visible to the Internet. 
 
@@ -86,7 +86,7 @@ localhost:8080
 </details>
 
 
-## Preparation for Website Deployment
+## Website Deployment Preparation
 <details>
   <summary>Establish a service to enable Java Web Application to always run on Server</summary>
 To run and start application automatically it will require a the JAR file from previous step to run from a .service file. 
@@ -182,7 +182,7 @@ If there are no errors, restart NGINX so the changes take effect:
 </details>
     
 
-## Register IP address to a Domain + route to Nginx server
+## Register IP address to a Domain + Route to Nginx server
 <details>
   <summary>Goto freenom.com and register your public IP Address to a Domain!</summary>
 

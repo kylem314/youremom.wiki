@@ -4,7 +4,7 @@ The Raspberry Pi is a very cheap computer that runs Linux, but it also provides 
 
 [Link to Raspberry Pi Purchase Kit on Amazon](https://www.amazon.com/CanaKit-Raspberry-Pi-Extreme-Kit/dp/B08B6G2RFG/ref=sr_1_3?keywords=raspberry+pi&qid=1638463441&sr=8-3)
 
-## Purchasing and setting up a Raspberry Pi
+## Raspberry Pi Purchase and Setup
 
 <details>
   <summary>Raspberry Pi Purchase</summary>

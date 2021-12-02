@@ -2,7 +2,10 @@
 
 The Raspberry Pi is a very cheap computer that runs Linux, but it also provides a set of GPIO (general purpose input/output) pins, allowing you to control electronic components for physical computing and explore the Internet of Things (IoT). We will use a Raspberry Pi to deploy our project and host it on the internet.
 
+[Link to Raspberry Pi Purchase Kit on Amazon](https://www.amazon.com/CanaKit-Raspberry-Pi-Extreme-Kit/dp/B08B6G2RFG/ref=sr_1_3?keywords=raspberry+pi&qid=1638463441&sr=8-3)
+
 ## Instruction on purchasing and setting up a Raspberry Pi (RPi)
+
 <details>
   <summary>Raspberry Pi Purchase</summary>
 

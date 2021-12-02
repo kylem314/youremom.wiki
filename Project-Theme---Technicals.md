@@ -12,10 +12,13 @@ Our project will be a website to organize college applications for students, inc
 - Login System complete with signup page and database
 - Calculator for application fees
 - To-do lists for each college
-- Calendar with deadlines
+- Calendar with deadlines; option to sort deadlines
 - Homepage complete with navbar
 - Slideshow/ bootstrap carousel slides for college and campus pictures
 - Integrate a mini lab page into the project
 - Make an About the Creators page
 - Confetti effect after submitting college apps
 - Tips on essays
+- global search bar
+- search bar to look through user's college list
+- search bar to search for college deadlines

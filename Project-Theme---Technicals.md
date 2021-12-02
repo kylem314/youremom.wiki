@@ -5,7 +5,7 @@ Our project will be a website to organize college applications for students, inc
 
 ![image](https://user-images.githubusercontent.com/72889453/144462025-09d32e1d-1f10-4644-9e63-6f8a449afffe.png)
 
-### Brain write
+### [Brain write](https://docs.google.com/document/d/18lFaZaopedXc487wXtfLStosBLSp5eLW73isZIXvl9A/edit)
 
 ### Technicals
 

@@ -22,6 +22,7 @@ The Raspberry Pi is a very cheap computer that runs Linux, but it also provides 
 Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS: 1. One time cost  2. All kinds of tinker projects in IOT realm can be performed using GPIO pins.  As for purchase options, CanaKit (my prefered) has options on Amazon that meet the bulleted list of requirements. There is a new option on raspberrypi.org that describes RPi as built into a keybaord (could be bulky in my use cases). 
 </details>
 
+<OL>
 <details>
   <summary>Click for Raspberry Pi 4 OS and Software!</summary>
 

@@ -1,4 +1,4 @@
-#Technicals
+## Technicals
 
 - Login System complete with signup page and database
 - Calculator for application fees

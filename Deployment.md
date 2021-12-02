@@ -4,6 +4,8 @@ The Raspberry Pi is a very cheap computer that runs Linux, but it also provides 
 
 [Link to Raspberry Pi Purchase Kit on Amazon](https://www.amazon.com/CanaKit-Raspberry-Pi-Extreme-Kit/dp/B08B6G2RFG/ref=sr_1_3?keywords=raspberry+pi&qid=1638463441&sr=8-3)
 
+![](https://www.google.com/search?q=raspberry+pi&rlz=1C1GMIN_enUS827US827&sxsrf=AOaemvLieg3ghtiVcYmYjqx5nxylUVIaYA:1638463711462&tbm=isch&source=iu&ictx=1&fir=TJ4wJpZVMQHa7M%252CDtHoUD5AlbtMeM%252C%252Fm%252F0gmg36g%253BpsxsaJQ5gUPe3M%252CZ85C9W5YOcZzpM%252C_%253BKOsHwIK5GIW0FM%252CvErWgQUqzSGjwM%252C_%253BiiZtxZ5jrKbUJM%252CnZlxN8w69dbUQM%252C_%253BqE_AaVRQmOWlkM%252Cw1OdgCcCqCTQ9M%252C_%253B8ijT5oaRgGkmNM%252CFgBJCXoO3NP41M%252C_&vet=1&usg=AI4_-kSB8jSTbTUYCxnW0ZXpG8M62nXCDA&sa=X&ved=2ahUKEwj4pf77yMX0AhVcl2oFHRVEDhkQ_B16BAhQEAE#imgrc=TJ4wJpZVMQHa7M)
+
 ## Purchasing and setting up a Raspberry Pi
 
 <details>
@@ -22,7 +24,6 @@ The Raspberry Pi is a very cheap computer that runs Linux, but it also provides 
 Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS: 1. One time cost  2. All kinds of tinker projects in IOT realm can be performed using GPIO pins.  As for purchase options, CanaKit (my prefered) has options on Amazon that meet the bulleted list of requirements. There is a new option on raspberrypi.org that describes RPi as built into a keybaord (could be bulky in my use cases). 
 </details>
 
-<OL>
 <details>
   <summary>Click for Raspberry Pi 4 OS and Software!</summary>
 

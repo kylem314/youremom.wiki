@@ -1,5 +1,5 @@
 ### Project Theme
-Our project will be a website to organize college applications for students, including features such as deadlines, due dates, and application fees.  We'll use a database of college application requirements 
+Our project will be a website to organize college applications for students, including features such as deadlines, due dates, and application fees.  We'll use a database of college application information
 
 ### Technicals
 

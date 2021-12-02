@@ -182,7 +182,7 @@ If there are no errors, restart NGINX so the changes take effect:
 </details>
     
 
-## Register IP address to a Domain and route to Nginx server
+## Register IP address to a Domain + route to Nginx server
 <details>
   <summary>Goto freenom.com and register your public IP Address to a Domain!</summary>
 

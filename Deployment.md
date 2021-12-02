@@ -1,10 +1,12 @@
 # Deployment Guide
 
+The Raspberry Pi is a very cheap computer that runs Linux, but it also provides a set of GPIO (general purpose input/output) pins, allowing you to control electronic components for physical computing and explore the Internet of Things (IoT). We will use a Raspberry Pi to deploy our project and host it on the internet.
+
 ## Instruction on purchasing and setting up a Raspberry Pi (RPi)
 <details>
-  <summary>Click for Raspberry Pi 4 purchase!</summary>
+  <summary>Raspberry Pi Purchase</summary>
 
-### RPi recommended specs
+### Recommended Specs
 <OL> 
 <li> Raspberry Pi 4 4GB Model B with 1.5GHz 64-bit quad-core CPU (4GB RAM) </li>
 <li> 32GB Samsung EVO+ Micro SD Card (Class 10) Pre-loaded with NOOBS, USB MicroSD Card Reader </li>

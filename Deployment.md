@@ -197,7 +197,7 @@ If there are no errors, restart NGINX so the changes take effect:
 
 
 <details>
-  <summary>Port Forward your public IP address access to your Nginx/RPi server</summary>
+  <summary>Port forward your public IP address access to your Nginx/RPi server</summary>
 
 ```diff
 - Your Public IP Address needs to connect to your host on Private IP network through Port Forwarding 

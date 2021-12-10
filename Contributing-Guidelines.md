@@ -7,4 +7,4 @@ In order to avoid problems, each person will work off of a branch and then ensur
 ![](https://cdn.discordapp.com/attachments/744687398666895403/917453821901410344/OIP.png)
 
 ### How to contribute
-We welcome contributions to our project, but request the proper procedure is followed.  To correctly open a pull request, s
+We welcome contributions to our project, but request the proper procedure is followed.  To correctly open a pull request, create a new branch
